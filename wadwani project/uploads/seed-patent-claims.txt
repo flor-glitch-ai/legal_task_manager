@@ -1,0 +1,5 @@
+PCT PATENT APPLICATION CLAIMS DRAFT
+Client: Lumen Technologies Corp.
+Matter: Lumen IP portfolio (IP-2026-029)
+
+Claim 1. A distributed optical switching architecture comprising...

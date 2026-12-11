@@ -1,0 +1,11 @@
+{
+  "name": "legal-task-manager",
+  "version": "1.0.0",
+  "description": "Legal Task Manager — Web-based Law Firm Management System with SQLite backend and RBAC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["law-firm", "legal", "management", "sqlite"],
+  "license": "ISC"
+}
